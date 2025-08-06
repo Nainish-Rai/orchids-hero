@@ -26,7 +26,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-[url('/bg.png')] bg-cover bg-no-repeat bg-bottom  h-[170vh] flex flex-col items-center justify-center py-32">
       <motion.h1
-        className="text-7xl text-gray-100 font-medium font-serif text-center"
+        className="text-7xl text-gray-100 font-medium  text-center"
         initial={{ opacity: 0, y: 50 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
